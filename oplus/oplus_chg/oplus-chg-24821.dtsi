@@ -810,6 +810,7 @@
 						CHG_PROTOCOL_VOOC
 						CHG_PROTOCOL_PPS
 						CHG_PROTOCOL_PD>;
+		oplus,protocol_wait_list = <CHG_PROTOCOL_UFCS 1000>;
 	};
 
 	oplus_ufcs_charge: oplus,ufcs_charge {
@@ -830,6 +831,7 @@
 		oplus,subboard_ntc_abnormal_current = <4000>;
 		oplus,lift_vbus_use_cpvout;
 		oplus,ufcs_need_reset_adapter;
+		oplus,ufcs_iot_info_interaction_support;
 
 		oplus,ufcs_warm_allow_vol = <4000>;
 		oplus,ufcs_warm_allow_soc = <55>;
@@ -2295,6 +2297,7 @@
 		oplus_spec,vooc_bad_volt_suspend = <3450 3400 3350 3300>;
 		oplus_spec,vooc_bad_volt_check_head_mask = /bits/ 8 <0x3>; /* VOOC 2.0/VOOC3.0 */
 		oplus_spec,ap_control_allow;
+		oplus,vbus_adjust_new_method;
 
 		oplus_spec,external_gauge_support;
 		oplus_spec,voocphy_current_default = <73>;
